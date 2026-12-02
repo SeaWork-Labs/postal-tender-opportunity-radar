@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "邮政招投标采购机会雷达"
+display_name_en: "Postal Service Tender Opportunity Radar"
+short_description: "查询邮政普遍服务、邮政网点设施、邮政寄递运营、邮政信息化与专用服务招投标采购机会，按服务形态与计价方式分层整理。"
+description: "查询邮政招投标采购机会，覆盖邮政普遍服务与邮政寄递、邮政网点与信报箱、邮政营业投递场所与处理中心、邮政车辆与装卸设备、邮政信息化与智能包裹柜、邮政代理与报刊发行、机要通信与邮政专用服务、邮政普遍服务补贴与政府购买邮政服务；按普遍服务、网点设施、寄递运营、信息设备与专用服务分层，依据原文整理服务范围、覆盖区域、资质许可、计价方式、采购阶段、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $postal-tender-opportunity-radar 查询与整理邮政招投标采购机会；默认全国近30个自然日第1页，可按地区、服务形态、设施类型和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天邮政普遍服务与政府购买邮政服务招投标项目，先看第1页。"
+  - "查邮政网点、信报箱与智能包裹柜建设采购，区分网点设施与信息设备分项。"
+  - "分析近6个月邮政寄递与邮政车辆采购中标线索，说明覆盖范围与金额口径。"
+examples_en:
+  - "Find nationwide universal postal service and government-purchased postal service tenders from the past 30 days, starting with page one."
+  - "Find post office outlets, mailboxes and smart parcel locker procurement, separating facilities and IT equipment."
+  - "Analyze six months of postal delivery and postal vehicle procurement awards by coverage and amount basis."
+interface:
+  display_name: "邮政招投标采购机会雷达"
+  short_description: "查询邮政普遍服务、邮政网点设施、邮政寄递运营、邮政信息化与专用服务招投标采购机会，按服务形态与计价方式分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $postal-tender-opportunity-radar 查询邮政招投标采购机会，并按服务形态与计价方式分层整理。"
